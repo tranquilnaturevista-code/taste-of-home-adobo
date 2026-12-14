@@ -25,7 +25,7 @@ from pathlib import Path
 ENTRY = (
     "Mom's chicken adobo: let the soy-vinegar sauce sizzle and catch "
     "on the pan for 30 seconds, then scrape its dark, garlicky caramel "
-    "over glossy chicken \u2014 Dad licks the spoon, 'quality control.'"
+    "over the glossy chicken \u2014 Dad licks the spoon: 'quality control.'"
 )
 
 MIN_CHARS = 1

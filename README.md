@@ -10,7 +10,7 @@ Entry for the [make.fun bounty "Taste of Home: One Line, One Trick"](https://mak
 
 `main.py` writes one home recipe line to `/output/entry.txt`:
 
-> Mom's chicken adobo: let the soy-vinegar sauce sizzle and catch on the pan for 30 seconds, then scrape its dark, garlicky caramel over glossy chicken — Dad licks the spoon, 'quality control.'
+> Mom's chicken adobo: let the soy-vinegar sauce sizzle and catch on the pan for 30 seconds, then scrape its dark, garlicky caramel over the glossy chicken — Dad licks the spoon: 'quality control.'
 
 The line names the dish and its one trick — letting the
 soy-vinegar sauce sizzle and catch on the pan for a countable
@@ -26,8 +26,8 @@ grows out of the cooking itself: Dad licking the spoon as
 python3 main.py   # writes /output/entry.txt (or $OUTPUT_DIR/entry.txt)
 ```
 
-Deterministic: the same line on every run. The output is 191
-characters of UTF-8 text (193 bytes), within the 1–200 character
+Deterministic: the same line on every run. The output is 195
+characters of UTF-8 text (197 bytes), within the 1–200 character
 gate, on a single line with no trailing newline. The program
 validates the line against the gate before and after writing and
 fails loudly if it ever breaks.
